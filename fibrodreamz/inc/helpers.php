@@ -339,9 +339,21 @@ function fd_brand( $footer = false ) {
  *
  * @param string $title Title.
  * @param string $subtitle Subtitle.
- * @param int    $image_id Optional background image.
+ * @param int    $image_id Optional background image. Defaults to the featured
+ *                         image of the page being viewed (or of the posts page).
  */
 function fd_page_hero( $title, $subtitle = '', $image_id = 0 ) {
+	if ( ! $image_id ) {
+		$fd_obj_id = 0;
+		if ( is_singular() ) {
+			$fd_obj_id = get_queried_object_id();
+		} elseif ( is_home() && get_option( 'page_for_posts' ) ) {
+			$fd_obj_id = (int) get_option( 'page_for_posts' );
+		}
+		if ( $fd_obj_id ) {
+			$image_id = (int) get_post_thumbnail_id( $fd_obj_id );
+		}
+	}
 	$style = '';
 	if ( $image_id ) {
 		$src = wp_get_attachment_image_url( $image_id, 'fd-slide' );
