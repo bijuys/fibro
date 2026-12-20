@@ -1,0 +1,16 @@
+/* Fibrodreamz admin fields */
+.fd-fields { display: flex; flex-wrap: wrap; gap: 14px 20px; }
+.fd-field { flex: 1 1 100%; }
+.fd-field--half { flex: 1 1 calc(50% - 20px); min-width: 240px; }
+.fd-field > label { display: block; font-weight: 600; margin-bottom: 5px; }
+.fd-field .description { margin-top: 4px; }
+.fd-field select { min-width: 220px; }
+.fd-field select[multiple] { min-height: 140px; }
+.fd-media__preview { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.fd-media__preview img { width: 80px; height: 80px; object-fit: cover; border-radius: 6px; border: 1px solid #dcdcde; }
+.fd-settings__form { background: #fff; border: 1px solid #dcdcde; border-top: 0; padding: 20px 24px; max-width: 1000px; }
+.fd-settings__intro { background: #fdf0f5; border-left: 4px solid #e8457c; padding: 10px 14px; margin: 0 0 20px; }
+.fd-settings .nav-tab-active { background: #fff; border-bottom-color: #fff; }
+.fd-setup-card { background: #fff; border: 1px solid #dcdcde; padding: 20px 24px; max-width: 900px; margin-top: 16px; }
+.fd-setup-card ol li { margin-bottom: 6px; }
+.form-field .fd-field label { display: block; }
