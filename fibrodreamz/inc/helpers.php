@@ -24,6 +24,7 @@ function fd_defaults() {
 		'hours'            => 'Mon – Sat: 9:00 AM – 7:00 PM',
 		'footer_about'     => 'Fibrodreamz is a leading mattress and furniture manufacturer from Manjeri, Kerala, crafting coir, latex, spring and foam beds since 1996 for homes, institutions and hospitals.',
 		'copyright'        => '© {year} Fibrodreamz. All rights reserved.',
+		'products_banner'  => 0,
 
 		// Social.
 		'facebook'         => '',

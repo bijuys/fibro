@@ -41,6 +41,7 @@ function fd_settings_schema() {
 				'hours'         => array( 'label' => __( 'Working hours', 'fibrodreamz' ), 'type' => 'text', 'half' => true ),
 				'footer_about'  => array( 'label' => __( 'Footer about text', 'fibrodreamz' ), 'type' => 'textarea' ),
 				'copyright'     => array( 'label' => __( 'Copyright line', 'fibrodreamz' ), 'type' => 'text', 'help' => __( '{year} is replaced with the current year.', 'fibrodreamz' ) ),
+				'products_banner' => array( 'label' => __( 'Products page banner', 'fibrodreamz' ), 'type' => 'image', 'help' => __( 'Background image for the top of the Products page and product search results. Category pages use their own banner (Products → Categories).', 'fibrodreamz' ) ),
 			),
 		),
 		'social'       => array(

@@ -13,11 +13,14 @@ $fd_term    = is_tax() ? get_queried_object() : null;
 $fd_action  = fd_products_url();
 $fd_title   = __( 'Our Products', 'fibrodreamz' );
 $fd_sub     = __( 'Mattresses, pillows and furniture made in Kerala – compare prices and offers.', 'fibrodreamz' );
-$fd_banner  = 0;
+$fd_banner  = (int) fd_opt( 'products_banner' );
 if ( $fd_term instanceof WP_Term ) {
 	$fd_title  = $fd_term->name;
 	$fd_sub    = $fd_term->description ? $fd_term->description : get_term_meta( $fd_term->term_id, 'fd_tagline', true );
-	$fd_banner = (int) get_term_meta( $fd_term->term_id, 'fd_banner_id', true );
+	$fd_term_banner = (int) get_term_meta( $fd_term->term_id, 'fd_banner_id', true );
+	if ( $fd_term_banner ) {
+		$fd_banner = $fd_term_banner; // Otherwise fall back to the Products page banner.
+	}
 	// Pre-tick the current term in the filters.
 	$fd_map = array(
 		'fd_product_cat'   => 'cat',
